@@ -1,0 +1,5 @@
+# google_sheet_cl_extension_pipeline
+
+[OBASK pipeline](https://github.com/OBASKTools/obask) for google_sheet_cl_extension_pipeline.
+
+To run the pipeline, please follow the `Run your project` steps of the [OBASK quick start guide](https://obasktools.github.io/obask/quick_start/)
